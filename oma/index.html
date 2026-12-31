@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>Oma eskaliert</title>
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Oma eskaliert">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#2a1238">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-192.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<canvas id="view"></canvas>
+<div id="speed"></div><div id="hurt"></div>
+<div id="hud" hidden>
+  <div id="xp"><i></i><b>1</b></div>
+  <div id="tl"><div id="hp"><i></i><b></b></div><div id="wp"></div></div>
+  <div id="clock">0:00</div>
+  <div id="tr"><span id="coins">0</span><span id="kills">0</span></div>
+  <button id="bPause" aria-label="Pause"><i></i><i></i></button>
+  <div id="boss" hidden><span></span><i><b></b></i></div>
+  <div id="arrow" hidden><i></i><span></span></div>
+  <div id="say"></div><div id="tip"></div>
+  <div id="combo"></div>
+  <button id="bRage" aria-label="Eskalieren"><i></i><span>Eskalieren!</span></button>
+  <button id="bTurbo" aria-label="Turbo"><i></i><span>Turbo</span></button>
+</div>
+<div id="stick" hidden><i></i></div>
+<section id="title" class="scr">
+  <h1><span>Oma</span><span>eskaliert</span></h1>
+  <div class="menu">
+    <p id="load">Oma zieht sich an …</p>
+    <div id="chars"></div>
+    <button id="bGo" class="big" disabled>Los!</button>
+    <div class="row"><button id="bShop">Kaffeekasse <b class="cc"></b></button><button id="bSound">Ton an</button></div>
+    <p id="best"></p>
+  </div>
+</section>
+<section id="shop" class="scr pan" hidden><h2>Kaffeekasse</h2><p>Du hast <b class="cc"></b> Münzen. Was du hier kaufst, bleibt für immer.</p><div id="ups"></div><button class="big" data-x="title">Zurück</button></section>
+<section id="cards" class="scr pan" hidden><h2></h2><div id="opts"></div><button id="bRoll"></button></section>
+<section id="chest" class="scr pan" hidden><h2>Schatztruhe!</h2><div id="slots"></div><p id="chestT"></p><button class="big" id="bTake">Her damit!</button></section>
+<section id="pause" class="scr pan" hidden><h2>Kaffeepause</h2><div id="build"></div><button class="big" id="bOn">Weiter</button><div class="row"><button id="bMus">Musik an</button><button id="bSfx">Geräusche an</button></div><button id="bQuit">Runde beenden</button></section>
+<section id="end" class="scr pan" hidden><h2></h2><p></p><div id="stats"></div><button class="big" id="bAgain">Nochmal!</button><button id="bEndless" hidden>Weiter eskalieren</button><button id="bHome">Zur Kaffeekasse</button></section>
+<div id="inst" hidden><b>Als App aufs iPhone</b><ol><li>Unten auf <strong>Teilen</strong> tippen (Quadrat mit Pfeil, je nach iOS hinter den drei Punkten)</li><li><strong>Zum Home-Bildschirm</strong> wählen</li><li><strong>Hinzufügen</strong> tippen</li></ol><button id="instX">Erstmal so spielen</button></div>
+<script src="js/three.min.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/art.js"></script>
+<script src="js/game.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

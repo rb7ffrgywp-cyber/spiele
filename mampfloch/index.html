@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>Mampfloch</title>
+<meta name="claude:search" content="Ein 3D-Spiel fürs Handy auf Deutsch im Stil von Hole.io und All in Hole. Man steuert ein hungriges Loch, frisst Äpfel, Autos und ganze Häuser und wird dabei immer größer. Fünf Welten mit fünfzehn Leveln, gegnerische Löcher, Bomben, fünf Riesen als Endgegner (darunter Babajaga), Verbesserungen und Gesichter zum Freischalten.">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Mampfloch">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#2c1a5e">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-192.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<canvas id="view"></canvas>
+<div id="flash"></div>
+<div id="hud" hidden>
+  <div id="top"><button id="bPause" aria-label="Pause"><i></i><i></i></button><div id="clock">2:00</div><div id="lvl"><b>1</b><i><u></u></i></div></div>
+  <div id="goals"></div>
+  <div id="boss" hidden></div>
+  <div id="rank"></div>
+  <div id="names"></div>
+  <div id="arrow" hidden></div>
+  <div id="say"></div><div id="tip"></div>
+  <button id="bSuck"><i></i><span>Sog</span></button>
+</div>
+<div id="stick" hidden><i></i></div>
+<section id="title" class="scr"><h1>Mampf<span>loch</span></h1><div class="menu"><p id="load">Loch wird gegraben …</p><p id="next"></p><button id="bGo" class="big" disabled>Mampfen!</button><div class="row"><button id="bMap">Welten</button><button id="bShop">Laden</button><button id="bSound">Ton an</button></div></div></section>
+<section id="map" class="scr pan" hidden><h2>Welten</h2><div id="worlds"></div><button class="big" data-x>Zurück</button></section>
+<section id="shop" class="scr pan" hidden><h2>Laden</h2><p>Du hast <b class="cc"></b> Münzen</p><div id="ups"></div><h3>Gesichter</h3><div id="skins"></div><button class="big" data-x>Zurück</button></section>
+<section id="intro" class="scr pan" hidden><h2></h2><p></p><div id="need"></div><button class="big" id="bStart">Los!</button></section>
+<section id="pause" class="scr pan" hidden><h2>Pause</h2><button class="big" id="bOn">Weiter</button><div class="row two"><button id="bMus"></button><button id="bSfx"></button></div><button id="bQuit">Level verlassen</button></section>
+<section id="end" class="scr pan" hidden><h2></h2><div id="stars"></div><p></p><div id="stats"></div><button class="big" id="bNext"></button><button id="bShop2">Laden</button><button id="bHome">Zum Start</button></section>
+<div id="inst" hidden><b>Als App aufs iPhone</b><ol><li>Auf <strong>Teilen</strong> tippen (Quadrat mit Pfeil, je nach iOS hinter den drei Punkten)</li><li><strong>Zum Home-Bildschirm</strong> wählen</li><li><strong>Hinzufügen</strong> tippen</li></ol><button id="instX">Erstmal so spielen</button></div>
+<script src="js/three.min.js"></script>
+<script src="js/models.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/game.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

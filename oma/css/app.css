@@ -1,0 +1,6 @@
+@font-face{font-family:"Lilita One";src:url(../fonts/lilita.woff2) format("woff2");font-weight:400}
+@font-face{font-family:Nunito;src:url(../fonts/nunito-700.woff2) format("woff2");font-weight:700}
+@font-face{font-family:Nunito;src:url(../fonts/nunito-800.woff2) format("woff2");font-weight:800}
+@font-face{font-family:Nunito;src:url(../fonts/nunito-900.woff2) format("woff2");font-weight:900}
+#inst{position:fixed;left:14px;right:14px;top:50%;transform:translateY(-50%);max-width:420px;margin:auto;z-index:9;background:var(--cream);border:5px solid var(--ink);border-radius:20px;padding:18px;box-shadow:0 0 0 100vmax rgba(42,18,56,.65)}
+#inst b{font:400 28px/1.1 "Lilita One",sans-serif}#inst ol{margin:12px 0 16px;padding-left:24px}#inst li{margin:7px 0}#inst strong{color:#c2185b;font-weight:900}#inst button{width:100%}
